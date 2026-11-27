@@ -1,0 +1,14 @@
+# Compilados de Maven
+target/
+
+# Dependencias y build del frontend
+node_modules/
+dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
